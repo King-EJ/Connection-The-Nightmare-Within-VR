@@ -15,17 +15,17 @@ ALREADY SET FOR THIS GAME
 
 VR CONTROLS
 -
-A interact 
+A = interact 
 
-B run / back 
+B = (L3)run / back 
 
-X reload, 
+X = reload, 
 
-Y Map when in map Left grip Y = inventory 
+Y = Map when in map Left grip Y = inventory 
 
-RT fire 
+RT = fire 
 
-Right grip aim + aim
+Right grip = aim + aim
 
 Right stick down = roll 
 
