@@ -41,6 +41,7 @@ Issues
 	* sound of walking and shots lower random (open\close map and its back)
 	* backing out munues leave a HUD in view for a short time
 	* better in 1st person the 3rd person is ok but player dont turn where he shot but shot land 
+	* loading level take longer
 	* more......
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
